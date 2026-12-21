@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DailyNews.Api/DailyNews.Api.csproj" />
+    <Project Path="src/DailyNews.Application/DailyNews.Application.csproj" />
+    <Project Path="src/DailyNews.Domain/DailyNews.Domain.csproj" />
+    <Project Path="src/DailyNews.Infrastructure/DailyNews.Infrastructure.csproj" />
+    <Project Path="src/DailyNews.Worker/DailyNews.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DailyNews.IntegrationTests/DailyNews.IntegrationTests.csproj" />
+    <Project Path="tests/DailyNews.UnitTests/DailyNews.UnitTests.csproj" />
+  </Folder>
+</Solution>
