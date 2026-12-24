@@ -3,12 +3,12 @@ using FluentValidation;
 
 namespace DailyNews.Application.Validators;
 
-public class CreateSourceRequstValidator : AbstractValidator<CreateSourceRequest>
+public class CreateSourceRequestValidator : AbstractValidator<CreateSourceRequest>
 {
     private static bool BeValidUrl(string url) =>
     Uri.TryCreate(url, UriKind.Absolute, out var uri) &&
     (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps);
-    public CreateSourceRequstValidator()
+    public CreateSourceRequestValidator()
     {
         RuleFor(x => x.Name)
             .NotEmpty()
